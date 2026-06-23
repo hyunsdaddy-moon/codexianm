@@ -1,0 +1,14 @@
+{
+  "id": "codexianm",
+  "name": "CodexianM",
+  "version": "0.2.18",
+  "minAppVersion": "1.5.0",
+  "description": "Run OpenAI Codex in your Obsidian vault with a Claudian-style CodexianM sidebar, image attachments, visual generation, and oh-my-codex setup.",
+  "author": "reallygood83",
+  "authorUrl": "https://x.com/reallygood83",
+  "fundingUrl": {
+    "YouTube": "https://www.youtube.com/@%EB%B0%B0%EC%9B%80%EC%9D%98%EB%8B%AC%EC%9D%B8-p5v",
+    "X": "https://x.com/reallygood83"
+  },
+  "isDesktopOnly": true
+}

@@ -1,0 +1,79 @@
+/* Codexian settings-only additions; chat UI stays on ObsidianCode .oc-* legacy. */
+.codexian-settings-card {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 14px;
+  padding: 14px;
+  margin: 12px 0;
+  background: var(--background-primary);
+}
+
+.codexian-settings-hint {
+  color: var(--text-muted);
+  font-family: var(--font-monospace);
+  font-size: 12px;
+}
+
+.codexian-status-line {
+  font-family: var(--font-monospace);
+  font-size: 12px;
+  white-space: pre-wrap;
+  background: var(--background-secondary);
+  padding: 10px;
+  border-radius: 10px;
+  max-height: 260px;
+  overflow: auto;
+}
+
+.oc-send-btn {
+  margin-left: 4px;
+}
+
+.codexian-visual-progress-status {
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--background-secondary);
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.codexian-visual-progress-status.is-success {
+  color: var(--text-success);
+}
+
+.codexian-visual-progress-status.is-error {
+  color: var(--text-error);
+}
+
+.codexian-visual-progress-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 320px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.codexian-visual-progress-item {
+  padding: 6px 8px;
+  border-left: 2px solid var(--background-modifier-border);
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.codexian-visual-progress-item.is-running::before {
+  content: "•";
+  color: #2563EB;
+  margin-right: 6px;
+}
+
+.codexian-visual-progress-item.is-success {
+  border-left-color: var(--text-success);
+  color: var(--text-success);
+}
+
+.codexian-visual-progress-item.is-error {
+  border-left-color: var(--text-error);
+  color: var(--text-error);
+}

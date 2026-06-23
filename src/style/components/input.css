@@ -1,0 +1,430 @@
+/* Input area */
+.oc-input-container {
+  position: relative;
+  padding: 12px 20px 20px;
+}
+
+/* Input wrapper (border container) */
+.oc-input-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 140px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background: var(--background-primary);
+}
+
+/* Selection indicator (shown when text is selected in editor) */
+.oc-selection-indicator {
+  position: absolute;
+  top: 4px;
+  right: 8px;
+  color: #7abaff;
+  font-size: 11px;
+  opacity: 0.9;
+  pointer-events: none;
+  white-space: nowrap;
+  z-index: 1;
+  background: var(--background-primary);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.oc-input {
+  width: 100%;
+  flex: 1 1 0;
+  min-height: 60px;
+  max-height: none;
+  resize: none;
+  padding: 14px 32px 10px;
+  border: none !important;
+  border-radius: 6px;
+  background: transparent !important;
+  color: var(--text-normal);
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.4;
+  box-shadow: none !important;
+  overflow-y: auto;
+  unicode-bidi: plaintext;
+}
+
+.oc-input:hover,
+.oc-input:focus {
+  outline: none !important;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.oc-input::placeholder {
+  color: var(--text-muted);
+}
+
+/* Input toolbar */
+.oc-input-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  padding: 8px 28px 12px 32px;
+}
+
+.oc-toolbar-spacer {
+  flex: 1 1 auto;
+  min-width: 8px;
+}
+
+.oc-image-file-input {
+  display: none;
+}
+
+/* Memory Map */
+.oc-memory-map-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 20px 14px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.oc-memory-map-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.oc-memory-map-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  color: var(--text-muted);
+  font-size: 14px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.oc-memory-map-title:hover {
+  color: var(--text-normal);
+}
+
+.oc-memory-map-toggle {
+  display: flex;
+  align-items: center;
+  color: var(--text-faint);
+}
+
+.oc-memory-map-toggle svg {
+  width: 12px;
+  height: 12px;
+}
+
+.oc-memory-map-icon {
+  display: flex;
+  align-items: center;
+  color: var(--interactive-accent);
+}
+
+.oc-memory-map-icon svg {
+  width: 13px;
+  height: 13px;
+}
+
+.oc-memory-map-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.oc-memory-map-btn {
+  padding: 6px 14px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 12px;
+  background: var(--background-primary);
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 20px;
+  cursor: pointer;
+}
+
+.oc-memory-map-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.oc-memory-map-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.oc-memory-map-primary {
+  border-color: var(--interactive-accent);
+  color: var(--interactive-accent);
+}
+
+.oc-memory-map-hint {
+  color: var(--text-faint);
+  font-size: 11px;
+}
+
+.oc-memory-map-results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.oc-memory-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+  max-width: 240px;
+  padding: 3px 5px 3px 8px;
+  border: 1px solid color-mix(in srgb, var(--interactive-accent) 40%, var(--background-modifier-border));
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--interactive-accent) 8%, transparent);
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.oc-memory-chip:hover {
+  background: color-mix(in srgb, var(--interactive-accent) 14%, transparent);
+}
+
+.oc-memory-chip-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text-normal);
+}
+
+.oc-memory-chip-reason {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text-faint);
+  font-size: 10px;
+  max-width: 80px;
+}
+
+.oc-memory-chip-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.oc-memory-chip-action svg {
+  width: 12px;
+  height: 12px;
+}
+
+.oc-memory-chip-action:hover {
+  background: var(--background-modifier-hover);
+  color: var(--interactive-accent);
+}
+
+.oc-memory-chip-tooltip {
+  display: none;
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 8px);
+  width: min(320px, 82vw);
+  padding: 10px 12px;
+  border: 1px solid color-mix(in srgb, var(--interactive-accent) 45%, var(--background-modifier-border));
+  border-radius: 10px;
+  background: var(--background-secondary);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  z-index: 20;
+  cursor: default;
+}
+
+.oc-memory-chip:hover .oc-memory-chip-tooltip,
+.oc-memory-chip:focus-within .oc-memory-chip-tooltip {
+  display: block;
+}
+
+.oc-memory-tooltip-title {
+  color: var(--text-normal);
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.oc-memory-tooltip-path {
+  color: var(--text-faint);
+  font-size: 11px;
+  line-height: 1.35;
+  margin-bottom: 8px;
+  word-break: break-all;
+}
+
+.oc-memory-tooltip-reasons {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.oc-memory-tooltip-reason {
+  color: var(--text-muted);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.oc-memory-tooltip-reason::before {
+  content: "•";
+  color: var(--interactive-accent);
+  margin-right: 6px;
+}
+
+.oc-memory-tooltip-score {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--background-modifier-border);
+  color: var(--text-faint);
+  font-size: 11px;
+}
+
+/* File indicator (attached files) */
+.oc-file-indicator {
+  display: none;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 14px 32px 6px 37px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+}
+
+.oc-file-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 10px;
+  padding: 5px 8px 5px 10px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 14px;
+  font-size: 14px;
+  max-width: 300px;
+  cursor: pointer;
+}
+
+.oc-file-chip-icon {
+  display: flex;
+  align-items: center;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.oc-file-chip-icon svg {
+  width: 12px;
+  height: 12px;
+}
+
+.oc-file-chip-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text-normal);
+}
+
+.oc-file-chip-remove {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  cursor: pointer;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.oc-file-chip-remove:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+/* Pin button on file chip */
+.oc-file-chip-pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  cursor: pointer;
+  color: var(--text-muted);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.oc-file-chip-pin svg {
+  width: 12px;
+  height: 12px;
+}
+
+.oc-file-chip-pin:hover {
+  background: var(--background-modifier-hover);
+  color: var(--interactive-accent);
+}
+
+/* Pinned state - show as active */
+.oc-file-chip-pinned .oc-file-chip-pin {
+  color: var(--interactive-accent);
+}
+
+.oc-file-chip:hover {
+  background: var(--background-modifier-hover);
+}
+
+/* Current note chip (slightly different styling) */
+.oc-file-chip.oc-file-chip-current {
+  border-color: var(--interactive-accent);
+  background: color-mix(in srgb, var(--interactive-accent) 10%, transparent);
+}
+
+/* Attached file chip (from @-mention) */
+.oc-file-chip.oc-file-chip-attached {
+  border-style: dashed;
+  opacity: 0.9;
+}
+
+/* Pinned file chip (won't be auto-replaced) */
+.oc-file-chip.oc-file-chip-pinned {
+  border-color: var(--interactive-accent);
+  border-width: 2px;
+  background: color-mix(in srgb, var(--interactive-accent) 15%, transparent);
+}
+
+.oc-file-chip.oc-file-chip-pinned .oc-file-chip-icon {
+  color: var(--interactive-accent);
+}
+
+/* Message Queue Indicator (shown below flavor text in thinking indicator) */
+.oc-queue-indicator {
+  display: none;
+  font-size: 12px;
+  color: var(--text-muted);
+  font-style: normal;
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Light blue border when instruction mode is active */
+.oc-input-instruction-mode {
+  border-color: #60a5fa !important;
+  box-shadow: 0 0 0 1px #60a5fa;
+}

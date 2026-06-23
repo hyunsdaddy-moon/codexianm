@@ -1,0 +1,135 @@
+/* ChatGPT-style model and reasoning selector */
+.oc-model-selector {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.oc-model-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 5px 12px;
+  border: 1px solid transparent;
+  border-radius: 16px;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.oc-model-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.oc-model-label {
+  font-weight: 500;
+}
+
+.oc-model-chevron,
+.oc-model-next,
+.oc-model-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.oc-model-chevron svg,
+.oc-model-next svg,
+.oc-model-check svg {
+  width: 14px;
+  height: 14px;
+}
+
+.oc-model-menu {
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 10px);
+  z-index: 1000;
+  display: flex;
+  align-items: flex-end;
+  gap: 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(4px);
+  transition: opacity 0.12s ease, transform 0.12s ease, visibility 0.12s ease;
+}
+
+.oc-model-selector:hover .oc-model-menu,
+.oc-model-selector.is-open .oc-model-menu,
+.oc-model-selector:focus-within .oc-model-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.oc-model-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 126px;
+  padding: 8px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 16px;
+  background: var(--background-primary);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.16);
+}
+
+.oc-model-main-panel {
+  border-start-end-radius: 10px;
+  border-end-end-radius: 10px;
+}
+
+.oc-model-submenu {
+  min-width: 168px;
+  margin-left: -1px;
+  border-start-start-radius: 10px;
+  border-end-start-radius: 10px;
+}
+
+.oc-model-section-title {
+  padding: 6px 8px 8px;
+  color: var(--text-faint);
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.oc-model-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 32px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  color: var(--text-normal);
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.oc-model-option:hover,
+.oc-model-option.selected {
+  background: var(--background-modifier-hover);
+}
+
+.oc-model-choice-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.oc-model-desc {
+  color: var(--text-faint);
+  font-size: 11px;
+  line-height: 14px;
+}
+
+.oc-model-check {
+  color: var(--text-normal);
+}
